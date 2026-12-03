@@ -1,0 +1,83 @@
+<p>ByteHerald finding: the release cadence broke its own record in the fourth quarter of 2026. Our rebuilt ledger counts 58 major releases from February 2024 to December 3, 2026, with 18 dated releases in Q4 2026 alone, three times the previous quarterly peak of 6 in Q4 2024. The newest entries are Google Gemini 4 Live on December 2, 2026 and Amazon Ergo on December 1, 2026. November 2026 contributed 12 of the 16 rows added in this update, so any snapshot of the frontier taken before November is already out of date.</p>
+<p><strong>Published:</strong> October 12, 2026. <strong>Last updated:</strong> December 3, 2026.</p>
+<ul>
+<li>Added 16 dated releases from October 13 to December 3, 2026, each coded from the lab announcement, model card, system card, or release record named in the sources paragraph.</li>
+<li>Recomputed the per-lab and per-quarter cadence from the full 58-row table and refreshed both charts.</li>
+<li>Placed the latest releases first, then the complete timeline, so the direct answer does not require scrolling to the end of the table.</li>
+</ul>
+<h2>The latest releases</h2>
+<p>The five newest rows in the ledger are Gemini 4 Live and Live Translate (Google, December 2, 2026), Amazon Ergo (Amazon, December 1, 2026), Gemini 4 Neon (Google, November 18, 2026), GPT-6.2 Astra and Sol (OpenAI, November 17, 2026), and Qwen4-Max (Alibaba, November 16, 2026). Google shipped eight of the sixteen newest rows. OpenAI still leads the full table on count with 16 releases, ahead of Google at 15 and Anthropic at 9.</p>
+<div class="separator" style="clear: both; text-align: center;"><img src="https://raw.githubusercontent.com/bh-img-assets/byteherald-images/main/img/timeline-chart-quarters.png" alt="Bar chart of major AI model releases per quarter from Q1 2024 to Q4 2026, with Q4 2026 at 18 dated releases" /></div>
+<p>Original chart: ByteHerald count of 56 dated releases, February 2024 to December 3, 2026. Two month-unconfirmed rows are excluded from the quarterly count.</p>
+<div class="separator" style="clear: both; text-align: center;"><img src="https://raw.githubusercontent.com/bh-img-assets/byteherald-images/main/img/timeline-chart-labs.png" alt="Bar chart of major releases per lab from 2024 to 2026: OpenAI 16, Google 15, Anthropic 9, DeepSeek 4, Meta 4, Moonshot 3, Alibaba 2, xAI 2, Amazon 1, Microsoft 1, Mistral 1" /></div>
+<p>Original chart: ByteHerald, counted from the timeline table below.</p>
+<h2>The complete timeline</h2>
+<table><thead><tr><th>Date</th><th>Model</th><th>Lab</th><th>The jump</th></tr></thead><tbody>
+<tr><td>Feb 15, 2024</td><td>Gemini 1.5 Pro</td><td>Google</td><td>First 1M-token context window</td></tr>
+<tr><td>Feb 15, 2024</td><td>Sora (preview)</td><td>OpenAI</td><td>Text-to-video stuns the industry</td></tr>
+<tr><td>Mar 4, 2024</td><td>Claude 3 (Opus/Sonnet)</td><td>Anthropic</td><td>New flagship family, Opus briefly leads</td></tr>
+<tr><td>Mar 17, 2024</td><td>Grok-1 (open weights)</td><td>xAI</td><td>Musk open-sources Grok</td></tr>
+<tr><td>Apr 18, 2024</td><td>Llama 3</td><td>Meta</td><td>Open-weights flagship resets expectations</td></tr>
+<tr><td>May 13, 2024</td><td>GPT-4o</td><td>OpenAI</td><td>Multimodal omni model, 2x faster, half the price</td></tr>
+<tr><td>May 14, 2024</td><td>Gemini 1.5 Flash</td><td>Google</td><td>Speed-optimized tier at I/O</td></tr>
+<tr><td>Jun 20, 2024</td><td>Claude 3.5 Sonnet</td><td>Anthropic</td><td>Coding leap; introduces Artifacts</td></tr>
+<tr><td>Jul 23, 2024</td><td>Llama 3.1 405B</td><td>Meta</td><td>First open model at frontier scale</td></tr>
+<tr><td>Sep 12, 2024</td><td>o1-preview</td><td>OpenAI</td><td>Reasoning models begin</td></tr>
+<tr><td>Oct 22, 2024</td><td>Claude 3.5 Sonnet (new)</td><td>Anthropic</td><td>Computer use, the agent era begins</td></tr>
+<tr><td>Dec 5, 2024</td><td>o1</td><td>OpenAI</td><td>Full reasoning flagship</td></tr>
+<tr><td>Dec 9, 2024</td><td>Sora</td><td>OpenAI</td><td>Video generation launches publicly</td></tr>
+<tr><td>Dec 11, 2024</td><td>Gemini 2.0 Flash</td><td>Google</td><td>Google agentic era starts</td></tr>
+<tr><td>Dec 20, 2024</td><td>o3 (preview)</td><td>OpenAI</td><td>Next-gen reasoning teased</td></tr>
+<tr><td>Dec 26, 2024</td><td>DeepSeek V3</td><td>DeepSeek</td><td>About $5.5M training cost shocks the industry</td></tr>
+<tr><td>Jan 20, 2025</td><td>DeepSeek R1</td><td>DeepSeek</td><td>Reasoning at about 1/30th the cost; market shock</td></tr>
+<tr><td>Jan 31, 2025</td><td>o3-mini</td><td>OpenAI</td><td>Cheap reasoning for everyone</td></tr>
+<tr><td>Feb 24, 2025</td><td>Claude 3.7 Sonnet</td><td>Anthropic</td><td>First hybrid reasoning model</td></tr>
+<tr><td>Mar 25, 2025</td><td>Gemini 2.5 Pro</td><td>Google</td><td>Reasoning plus 1M-token context</td></tr>
+<tr><td>Apr 5, 2025</td><td>Llama 4 (Scout/Maverick)</td><td>Meta</td><td>Natively multimodal open models</td></tr>
+<tr><td>Apr 16, 2025</td><td>o3 / o4-mini</td><td>OpenAI</td><td>The full reasoning lineup</td></tr>
+<tr><td>Apr 29, 2025</td><td>Qwen3</td><td>Alibaba</td><td>Open hybrid-reasoning family</td></tr>
+<tr><td>May 22, 2025</td><td>Claude Opus 4 / Sonnet 4</td><td>Anthropic</td><td>Best coding models of their moment</td></tr>
+<tr><td>Jul 2025</td><td>Kimi K2</td><td>Moonshot</td><td>Open-weights agentic coding</td></tr>
+<tr><td>Aug 7, 2025</td><td>GPT-5</td><td>OpenAI</td><td>The unified flagship</td></tr>
+<tr><td>Q4 2025</td><td>Claude Opus 4.5</td><td>Anthropic</td><td>Incremental flagship refresh</td></tr>
+<tr><td>Early 2026</td><td>DeepSeek V4</td><td>DeepSeek</td><td>Open-weights flagship refresh</td></tr>
+<tr><td>Mar 3, 2026</td><td>Gemini 3.1 Flash-Lite</td><td>Google</td><td>Ultra-cheap fast tier</td></tr>
+<tr><td>Apr 2026</td><td>Gemini 3.1 Pro</td><td>Google</td><td>Strongest scalable multimodal reasoning</td></tr>
+<tr><td>Apr 16, 2026</td><td>Claude Opus 4.7</td><td>Anthropic</td><td>Top SWE-bench Verified score (78.4%)</td></tr>
+<tr><td>Apr 2026</td><td>Claude Mythos</td><td>Anthropic</td><td>High-end cyber and coding</td></tr>
+<tr><td>Apr 23, 2026</td><td>GPT-5.5</td><td>OpenAI</td><td>Flagship refresh for real work</td></tr>
+<tr><td>Late Apr 2026</td><td>DeepSeek V4-Pro</td><td>DeepSeek</td><td>Near GPT-5.5 and Opus 4.7 at lower API cost</td></tr>
+<tr><td>Aug 13, 2026</td><td>Gemini 3.7 Flash</td><td>Google</td><td>Fast tier, strong terminal-bench scores</td></tr>
+<tr><td>Sep 3, 2026</td><td>GPT-6 Astra</td><td>OpenAI</td><td>Most capable; cracked a 217-year-old cipher</td></tr>
+<tr><td>Sep 22, 2026</td><td>GPT-6 Sol / Luna</td><td>OpenAI</td><td>The API, Work and Codex generation</td></tr>
+<tr><td>Sep 29, 2026</td><td>GPT-6.1 Sol</td><td>OpenAI</td><td>DevDay upgrade: coding, computer use, accuracy</td></tr>
+<tr><td>Oct 7, 2026</td><td>GPT-6 + Intelligent UI</td><td>OpenAI</td><td>ChatGPT goes interactive for 1.2B weekly users</td></tr>
+<tr><td>Oct 7, 2026</td><td>Mistral Large 4 Le Chonk</td><td>Mistral</td><td>The European flagship returns</td></tr>
+<tr><td>Oct 13, 2026</td><td>Gemini 4 Argon</td><td>Google</td><td>Gemini 4 generation opens; 217-page safety and security report</td></tr>
+<tr><td>Oct 27, 2026</td><td>Genie 4</td><td>Google DeepMind</td><td>Real-time world model with native audio and live steering</td></tr>
+<tr><td>Nov 4, 2026</td><td>Kimi K3.1 Pro (open weights)</td><td>Moonshot</td><td>2.8T-parameter weights published; model launched in app and API on Oct 23</td></tr>
+<tr><td>Nov 5, 2026</td><td>GPT-6 Cyber</td><td>OpenAI</td><td>Critical-rated cyber model gated to approved Daybreak Red customers</td></tr>
+<tr><td>Nov 5, 2026</td><td>Gemini Omni 1.2 Flash</td><td>Google</td><td>Native 15-second video at $0.07 per second at 720p</td></tr>
+<tr><td>Nov 9, 2026</td><td>Claude Fable 5.2 / Mythos 5.2</td><td>Anthropic</td><td>One underlying model, two safeguard configurations</td></tr>
+<tr><td>Nov 9, 2026</td><td>Muse Ember</td><td>Meta</td><td>Smallest Muse model, $0.10 per million input tokens</td></tr>
+<tr><td>Nov 10, 2026</td><td>Gemini 4 Carbon</td><td>Google</td><td>Flagship reasoning model reaches general availability</td></tr>
+<tr><td>Nov 10, 2026</td><td>Gemini Robotics 2.5</td><td>Google DeepMind</td><td>Robotics partner release; vendor-reported Mercedes pilot at 96 percent success</td></tr>
+<tr><td>Nov 12, 2026</td><td>Gemini 4 Hydrogen</td><td>Google</td><td>Fast everyday tier with a free API tier</td></tr>
+<tr><td>Nov 16, 2026</td><td>Qwen4-Max</td><td>Alibaba</td><td>2.4T-parameter flagship, 71B active per token, API only</td></tr>
+<tr><td>Nov 17, 2026</td><td>GPT-6.2 Astra / Sol</td><td>OpenAI</td><td>First external OpenAI model rated High for AI self-improvement</td></tr>
+<tr><td>Nov 17, 2026</td><td>MAI Code 2</td><td>Microsoft</td><td>Coding model card rates CBRN risk High</td></tr>
+<tr><td>Nov 18, 2026</td><td>Gemini 4 Neon</td><td>Google</td><td>Mid-tier model adapted from Carbon for frequent complex work</td></tr>
+<tr><td>Dec 1, 2026</td><td>Amazon Ergo</td><td>Amazon</td><td>1.1T-parameter open-weights model for agentic coding</td></tr>
+<tr><td>Dec 2, 2026</td><td>Gemini 4 Live / Live Translate</td><td>Google</td><td>Real-time audio at 0.39 seconds to first audio</td></tr>
+<tr><td>2026*</td><td>Grok 4</td><td>xAI</td><td>Month unconfirmed</td></tr>
+<tr><td>2026*</td><td>Kimi K2.5</td><td>Moonshot</td><td>Month unconfirmed</td></tr>
+</tbody></table>
+<h2>What the rebuilt timeline reveals</h2>
+<p><strong>The cadence tripled in one quarter.</strong> From Q1 2024 to Q3 2026, no quarter in this ledger exceeded 6 dated releases, and the average held near 4 per quarter. Q4 2026 reached 18 dated releases by December 3, with December still unfinished. November 2026 alone added 12 rows, which is more than any full quarter before it. Analysis: the frontier is no longer shipping on a quarterly rhythm. It is shipping on a weekly one, and the unit of competition has shifted from the flagship launch to the family rollout, with Google releasing Carbon, Hydrogen, and Neon in nine days and Anthropic and OpenAI shipping paired configurations on single dates.</p>
+<p><strong>Access split into tiers.</strong> The November rows are defined as much by who may use the model as by what the model does. GPT-6 Cyber is limited to approved Daybreak Red customers. Claude Mythos 5.2 is limited to verified cyber and life sciences organizations while Fable 5.2 is generally available. Gemini 4 Carbon reached general availability on November 10 after a restricted October preview. Qwen4-Max is API only with no weights. Amazon Ergo moved the other way, publishing 1.1 trillion parameters of open weights on December 1. Our <a href="https://www.byteherald.com/2026/11/the-ai-transparency-scoreboard-what-six.html">transparency scoreboard of six labs</a> codes the system cards and model cards behind several of these rows.</p>
+<p><strong>Price became a release feature.</strong> Muse Ember launched at $0.10 per million input tokens. Gemini 4 Hydrogen kept a free tier. Gemini 4 Carbon and Argon moved from introductory $2 and $10 pricing to $4 and $20 on December 1. The timeline now has to be read beside <a href="https://www.byteherald.com/2026/10/gpt-6-vs-claude-vs-gemini-october-2026.html">the per-token price ledger</a>, because a release date without its price tier no longer tells a buyer what changed.</p>
+<p><strong>The interface kept widening.</strong> Genie 4 generates audio with the world it simulates. Gemini Omni 1.2 Flash stretched native video to 15 seconds. Gemini 4 Live cut time to first audio to 0.39 seconds. Gemini Robotics 2.5 moved into partner production lines. The model race of 2024 was about context windows and reasoning. The race at the end of 2026 is about which surfaces the model can inhabit, and <a href="https://www.byteherald.com/2026/10/5-ai-coding-assistants-one-scorecard.html">our coding assistant scorecard</a> shows why the product around the model still decides the value.</p>
+<h2>Methodology and limits</h2>
+<p>Methodology: ByteHerald carried the February 2024 to October 2026 rows from the original October 2026 compilation, then coded each new row from the lab announcement, model card, system card, or release record named in the sources paragraph. Dates are public announcement, general availability, or weights publication dates, and the table states which event each November and December date represents where the distinction matters. A release counts as major when it is a frontier flagship, a new model family or tier from a tracked lab, a new modality model, or a frontier-scale open-weights release. Announced models that have not shipped, including NVIDIA Nemotron 4 Super scheduled for early 2027, are excluded. Per-lab counts treat paired configurations released together, such as Claude Fable 5.2 and Mythos 5.2, as one row, matching the original table treatment of Claude 3 Opus and Sonnet. Quarterly counts exclude the two month-unconfirmed rows. Limits: vendor benchmark and pilot figures in the jump column are vendor-reported unless the table says otherwise, and inclusion in this ledger is not a capability ranking. What the evidence does not establish is which November model is best; it establishes when each model became available, to whom, and at what stated price or access tier.</p>
+<p>Analysis: a timeline like this is usually marketing. This one is a warning about speed. A state-of-AI snapshot older than one month is now wrong, because November 2026 rewrote the top of the table in twelve rows. The labs that matter at the end of 2026 are not only the ones that ship the most models. They are the ones whose access tiers, prices, and interfaces turn a release into infrastructure before the next row lands.</p>
+<p>By ByteHerald Staff. Anthropic announced Claude Fable 5.2 and Claude Mythos 5.2 on November 9, 2026, stating that they are the same underlying model with different safeguards and pricing both at $8 per million input tokens and $40 per million output tokens. OpenAI released GPT-6.2 Astra and Sol on November 17, 2026, and its GPT-6.2 system card dated November 17, 2026 rates both models Critical for cybersecurity and Astra High for AI self-improvement. OpenAI introduced GPT-6 Cyber on November 5, 2026 as a Critical-rated cybersecurity model available first to select approved Daybreak Red customers. Google announced Gemini 4 Carbon general availability on November 10, 2026, Gemini 4 Hydrogen on November 12, 2026, and Gemini 4 Neon on November 18, 2026, completing a four-model Gemini 4 family with 1M-token context windows. Google DeepMind announced Genie 4 on October 27, 2026 as a real-time world model generating native audio with live natural-language steering, and released Gemini Robotics 2.5 to robotics partners on November 10, 2026. Google DeepMind announced Gemini Omni 1.2 Flash on November 5, 2026 with native 15-second clips at $0.07 per second for 720p video, and Google released Gemini 4 Live and Live Translate on December 2, 2026 with 0.39 seconds to first audio. Alibaba released Qwen4-Max on November 16, 2026 as a 2.4 trillion parameter mixture-of-experts model activating 71 billion parameters per token with a 1M-token context window. Meta released Muse Ember on November 9, 2026 at $0.10 per million input tokens and $0.50 per million output tokens through its Model API. Moonshot AI published the full Kimi K3.1 Pro weights on Hugging Face on November 4, 2026, after launching the model in its app and API on October 23, 2026. Amazon released Ergo on December 1, 2026 as a 1.1 trillion parameter open-weights mixture-of-experts model with 55 billion active parameters per token, and its Bedrock model card lists the launch date as December 1, 2026. Microsoft published the MAI Code 2 model card on November 17, 2026, rating its CBRN risk level High. Google published the Gemini 4 Argon Safety and Security Report on October 13, 2026, the date Argon reached general availability. ByteHerald compiled the February 2024 to October 2026 rows from lab announcements in October 2026, with day-level dates verified and month-unconfirmed rows marked with an asterisk.</p>
