@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /search
+Allow: /
+
+Sitemap: https://www.byteherald.com/sitemap.xml
+Sitemap: https://www.byteherald.com/sitemap-pages.xml
+Sitemap: https://www.byteherald.com/feeds/posts/default
