@@ -1,0 +1,14 @@
+<h2>Corrections Log</h2>
+<p>This log records corrections to published ByteHerald articles. Each entry states the article, what changed, and when it changed. Minor spelling and formatting fixes may be made without an entry. Material corrections are always logged here, and the corrected article carries a visible update note.</p>
+<h2>How to report an error</h2>
+<p>If you find an error in a ByteHerald article, email <a href="mailto:hello@byteherald.com">hello@byteherald.com</a> with the article link, the statement in dispute, and a reliable source that supports the concern. We check every report against the cited source, correct the article visibly where it is wrong, and add an entry below. Our verification process is described on our <a href="https://www.byteherald.com/p/methodology.html">Methodology</a> page.</p>
+<h2>Entries</h2>
+<p>This page was created on October 28, 2026, to hold corrections going forward. It covers corrections to articles after publication; fixes made during editing and inspection before publication are not listed here.</p>
+<table>
+<thead><tr><th>Date corrected</th><th>Article</th><th>What changed</th></tr></thead>
+<tbody>
+<tr><td>November 17, 2026</td><td>The Fed Chair Just Mapped Three Ways the AI Boom Ends</td><td>Corrected the November 16 index closes from Nasdaq 24,556.89 (-2.30 percent) and S&amp;P 500 7,427.40 (-1.78 percent) to Nasdaq 24,509.76 (-2.49 percent) and S&amp;P 500 7,416.59 (-1.92 percent), per Associated Press closing figures. The original figures were mid-session numbers.</td></tr>
+</tbody>
+</table>
+<p>By ByteHerald Staff. This log is maintained as part of ByteHerald's transparency standards and is updated whenever a published article is corrected.</p>
+<p><em>Last updated: December 28, 2026.</em></p>
