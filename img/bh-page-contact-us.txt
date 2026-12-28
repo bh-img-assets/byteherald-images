@@ -1,0 +1,12 @@
+<h2>Contact ByteHerald</h2>
+<p>Every inquiry to ByteHerald goes through one address: <a href="mailto:hello@byteherald.com"><strong>hello@byteherald.com</strong></a>. We do not conduct business through social media direct messages, and messages sent there may not be read.</p>
+<h2>Corrections and news tips</h2>
+<p>Spotted an error in a ByteHerald article? Email us with the article link, the statement in dispute, and a reliable source that supports the concern. We check every report against the cited source. Where we are wrong, we correct the article visibly and record the change on our <a href="https://www.byteherald.com/p/corrections-log.html">Corrections Log</a>. News tips with documents or data are welcome at the same address; tell us what you have and how you obtained it.</p>
+<h2>Press and company inquiries</h2>
+<p>Companies announcing products, funding, or research may send materials to <a href="mailto:hello@byteherald.com">hello@byteherald.com</a>. Sending a release does not guarantee coverage, and coverage decisions are editorial, never paid. Press release distribution inquiries are handled at the same address with "Partnership" in the subject line.</p>
+<h2>What we do not accept</h2>
+<p>ByteHerald does not accept unsolicited guest posts, paid link insertions, or SEO pitches. Messages of that kind will not receive a reply. We also do not sell editorial coverage, rankings, or reviews.</p>
+<h2>Response times</h2>
+<p>We read everything sent to the address above. Corrections reports are prioritized. Other mail is typically answered within two to three business days when a reply is warranted. How we verify what we publish is described on our <a href="https://www.byteherald.com/p/methodology.html">Methodology</a> page, and who we are is on our <a href="https://www.byteherald.com/p/about-us.html">About</a> page.</p>
+<p><em>Last updated: December 28, 2026.</em></p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact ByteHerald","url":"https://www.byteherald.com/p/contact-us.html","mainEntity":{"@type":"Organization","name":"ByteHerald","url":"https://www.byteherald.com/","email":"hello@byteherald.com","contactPoint":{"@type":"ContactPoint","email":"hello@byteherald.com","contactType":"editorial"}}</script>
