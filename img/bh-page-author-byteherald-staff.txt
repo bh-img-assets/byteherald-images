@@ -1,0 +1,24 @@
+<h2>ByteHerald Staff</h2>
+<p><strong>Editorial Team, ByteHerald.</strong> ByteHerald Staff is the byline for articles produced by the ByteHerald newsroom, the independent technology magazine covering artificial intelligence, AI tools, SaaS, and technology policy. The publication is led by <a href="https://www.byteherald.com/p/about-us.html">Uzair Islam Asad, Founder and Editor-in-Chief</a>, who oversees editorial direction and publishing standards.</p>
+<h2>How Staff articles are produced</h2>
+<p>Every Staff article is built from primary sources, carries original data or analysis compiled by the newsroom, and ends with a sources paragraph naming each source and its publication date. Claims in company announcements are checked against the underlying record, and analysis is labeled separately from reporting. The full standard is described on our <a href="https://www.byteherald.com/p/methodology.html">Methodology</a> page. Material errors are corrected visibly and recorded on our <a href="https://www.byteherald.com/p/corrections-log.html">Corrections Log</a>.</p>
+<h2>Coverage areas</h2>
+<p>AI models and labs, chips and datacenters, AI markets and company finances, and government regulation of AI. Corrections and tips: <a href="mailto:hello@byteherald.com">hello@byteherald.com</a>.</p>
+<h2>Selected articles</h2>
+<ul>
+<li><a href="https://www.byteherald.com/2026/10/anthropic-bans-being-cruel-to-claude-we.html">Anthropic Bans Being Cruel to Claude. We Checked 4 Policies</a></li>
+<li><a href="https://www.byteherald.com/2026/10/cisco-bet-unlimited-ai-tokens-on-98.html">Cisco Bet Unlimited AI Tokens on a 98% Code Rewrite</a></li>
+<li><a href="https://www.byteherald.com/2026/10/every-government-ai-ban-mapped-18-bans.html">Every Government AI Ban, Mapped: 18 Bans in 15 Countries</a></li>
+<li><a href="https://www.byteherald.com/2026/11/agent-arena-explained-how-agents-get.html">Agent Arena, Explained: How Agents Get Graded on Real Work</a></li>
+<li><a href="https://www.byteherald.com/2026/11/amazon-and-google-will-own-284-of.html">Amazon and Google Will Own 28.4% of Anthropic After IPO</a></li>
+<li><a href="https://www.byteherald.com/2026/11/chatgpt-wallet-lets-agents-pay-not.html">ChatGPT Wallet Lets Agents Pay. Not Every Store Agrees</a></li>
+<li><a href="https://www.byteherald.com/2026/11/democrats-open-nvidia-inquiry-over-h200.html">Democrats Open Nvidia Inquiry Over H200 Sales to China</a></li>
+<li><a href="https://www.byteherald.com/2026/11/four-nonprofits-sued-five-ai-giants-to.html">Four Nonprofits Sued Five AI Giants to Freeze New Models</a></li>
+<li><a href="https://www.byteherald.com/2026/11/nvidia-funded-its-own-demand-wsj-has.html">Nvidia Funded Its Own Demand. The WSJ Has the Receipts</a></li>
+<li><a href="https://www.byteherald.com/2026/11/openais-models-found-14-in-amds.html">OpenAI's Models Found 14% in AMD's Flagship GPU Design</a></li>
+<li><a href="https://www.byteherald.com/2026/11/the-ai-chip-smuggling-ledger-3-billion.html">The AI Chip Smuggling Ledger: $3 Billion Charged</a></li>
+<li><a href="https://www.byteherald.com/2026/11/the-nvidia-challenger-ledger-10-chip.html">The Nvidia Challenger Ledger: 10 Chip Startups, $15B Raised</a></li>
+<li><a href="https://www.byteherald.com/2026/11/your-language-decides-what-ai-costs-you.html">Your Language Decides What AI Costs You in Energy</a></li>
+</ul>
+<p><em>Last updated: December 28, 2026.</em></p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"ByteHerald Staff","url":"https://www.byteherald.com/p/author-byteherald-staff.html","mainEntity":{"@type":"Organization","name":"ByteHerald Staff","url":"https://www.byteherald.com/p/author-byteherald-staff.html","parentOrganization":{"@type":"Organization","name":"ByteHerald","url":"https://www.byteherald.com/","founder":{"@type":"Person","name":"Uzair Islam Asad","jobTitle":"Founder and Editor-in-Chief"}}}}</script>
