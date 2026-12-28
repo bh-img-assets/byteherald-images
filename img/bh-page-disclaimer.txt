@@ -1,0 +1,11 @@
+<h2>Disclaimer</h2>
+<p><em>Last updated: December 28, 2026.</em></p>
+<p>ByteHerald publishes reporting and analysis about artificial intelligence, technology companies, and markets for general information. Nothing on byteherald.com is financial, investment, legal, medical, or professional advice, and no article should be treated as a recommendation to buy, sell, or hold any security or product.</p>
+<h2>Accuracy</h2>
+<p>We verify reporting against primary sources and name those sources, with publication dates, at the end of every article. Companies' claims are reported as claims, and our analysis is labeled as analysis. Even so, information changes: prices, product capabilities, benchmark results, and company positions cited in an article reflect the record at publication. Where we get something materially wrong, we correct it visibly and log the change on our <a href="https://www.byteherald.com/p/corrections-log.html">Corrections Log</a>.</p>
+<h2>Forward-looking statements</h2>
+<p>Articles may discuss forecasts, guidance, and projections made by companies, analysts, or researchers. Those are the statements of their makers, attributed as such, not guarantees by ByteHerald. Market figures, including share prices and index closes, are historical data points, not predictions.</p>
+<h2>External links and images</h2>
+<p>Links to external sites are provided for sourcing and reference; ByteHerald does not control and is not responsible for their content. Product screenshots and company materials belong to their respective owners and are used for commentary and review, with credit where applicable.</p>
+<h2>Commercial relationships</h2>
+<p>Editorial coverage is never sold. ByteHerald does not accept unsolicited guest posts or paid link insertions. Any commercial content is labeled as such. Questions go to <a href="mailto:hello@byteherald.com">hello@byteherald.com</a>; see our <a href="https://www.byteherald.com/p/contact-us.html">Contact</a> page.</p>
